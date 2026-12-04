@@ -1,0 +1,222 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header styling */
+header {
+    background-color: #123047;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Navigation styling */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f4c95d;
+}
+
+
+/* Main content styling */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+/* Individual sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Heading styling */
+h2 {
+    color: #123047;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #123047;
+}
+
+
+
+/* Text and list styling */
+p {
+    margin-bottom: 15px;
+}
+
+ul,
+ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+dt {
+    font-weight: bold;
+    color: #123047;
+    margin-top: 12px;
+}
+
+dd {
+    margin-bottom: 12px;
+}
+
+
+/* General link styling */
+a {
+    transition: color 0.3s ease;
+}
+
+
+/* Product card styling */
+.product {
+    border: 1px solid #dce3e8;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+
+/* Product titles */
+.product-title {
+    font-size: 22px;
+    color: #123047;
+    margin-bottom: 8px;
+}
+
+
+/* Product prices */
+.product-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #16834a;
+}
+
+
+/* Featured product */
+.featured {
+    border: 2px solid #16834a;
+    background-color: #f0fff5;
+}
+
+
+/* Button styling */
+button {
+    background-color: #16834a;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #106638;
+}
+
+
+/* Disabled button */
+button:disabled {
+    background-color: #b8c0c8;
+    color: #ffffff;
+    cursor: not-allowed;
+}
+
+
+/* First product */
+.product:first-of-type {
+    border-top: 4px solid #123047;
+}
+
+
+/* Last product */
+.product:last-of-type {
+    border-bottom: 4px solid #16834a;
+}
+
+
+/* Button inside featured product */
+.featured button {
+    background-color: #123047;
+}
+
+
+/* First letter of product titles */
+.product-title::first-letter {
+    font-size: 30px;
+    color: #16834a;
+    font-weight: bold;
+}
+
+
+/* Footer styling */
+footer {
+    background-color: #123047;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* Product image styling */
+.product img {
+    width: 100%;
+    max-width: 350px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
