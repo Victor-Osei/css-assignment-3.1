@@ -10,7 +10,7 @@
 
 **Compulsory Platform:** CSS Diner – Completed (32/32)
 
-**Direct Social Media Post:** [Paste your X post URL here]
+**Direct Social Media Post:** https://x.com/goodkid_el/status/2128965847217783044
 
 ## What I Built
 I styled my existing Jollof Kitchen HTML page using an external CSS stylesheet. I also added a product showcase featuring a laptop, keyboard and mouse.
