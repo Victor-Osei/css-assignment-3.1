@@ -1,40 +1,27 @@
+# CSS Assignment 3.1 – Submission
 
-# CSS Assignment Submission
+**Name:** Victor Osei Duah
 
-Name: Victor Osei Duah
+**Assignment:** 3.1 – Style an HTML Page and Prove Your Selectors
 
-Assignment number: 3.1
+**GitHub Repository:** https://github.com/Victor-Osei/css-assignment-3.1
 
-GitHub repository URL: Pending
+**Live Preview:** https://victor-osei.github.io/css-assignment-3.1/
 
-Live preview URL: Pending
+**Compulsory Platform:** CSS Diner – Completed (32/32)
 
-Compulsory platform: CSS Diner
+**Direct Social Media Post:** [Paste your X post URL here]
 
-Direct social post URL: Pending
+## What I Built
+I styled my existing Jollof Kitchen HTML page using an external CSS stylesheet. I also added a product showcase featuring a laptop, keyboard and mouse.
 
-## What I built
+## What I Learned
+I learned how to use different CSS selectors, style HTML elements, control spacing and create hover and disabled button effects.
 
-I transformed my existing Jollof Rice recipe webpage into a styled website using HTML and external CSS.
-
-The webpage includes a recipe section, navigation menu, product showcase with three products (Laptop, Keyboard and Mouse), a featured product, product images and styled buttons.
-
-## What I learned
-
-1. How to connect an external CSS stylesheet to an HTML document.
-2. How to use element, class, ID, descendant, child and pseudo-class selectors.
-3. How to style images, buttons, headings, lists and product cards.
-4. How to use pseudo-elements such as ::first-letter.
-5. How to use CSS Diner to practise CSS selectors.
-
-## Biggest problem and how I fixed it
-
-One challenge was organising the original HTML content correctly after introducing new sections.
-
-I fixed this by restructuring the webpage using semantic HTML elements such as header, nav, main, section, article and footer.
+## Biggest Challenge and How I Solved It
+Organising my existing HTML structure while adding new sections was my biggest challenge. I solved it by restructuring the page into clear sections and applying appropriate CSS classes and selectors.
 
 ## Evidence
-
-- Screenshots: Before and after webpage screenshots.
-- Required exercise/game proof: CSS Diner completion screenshots (32/32 levels).
-- Relevant report file: ANSWERS.md.
+- Before and after webpage screenshots
+- CSS Diner completion screenshots
+- ANSWERS.md selector explanations
